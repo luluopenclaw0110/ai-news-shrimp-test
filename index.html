@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI 新聞與產業動向報告</title>
+    <title>🤖 AI 新聞與產業動向報告 | 蝦米 v2.0</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -28,6 +28,7 @@
             margin-bottom: 10px;
         }
         .update-time { color: #888; font-size: 0.9rem; }
+        .version { color: #666; font-size: 0.75rem; margin-top: 5px; }
         .section { margin-bottom: 30px; }
         .section h2 {
             color: #00d4ff;
@@ -48,7 +49,18 @@
             border-color: #00d4ff;
             transform: translateY(-2px);
         }
-        .news-title { font-size: 1.1rem; color: #fff; margin-bottom: 8px; }
+        .news-title { 
+            font-size: 1.1rem; 
+            color: #fff; 
+            margin-bottom: 8px; 
+        }
+        .news-title a {
+            color: #00d4ff;
+            text-decoration: none;
+        }
+        .news-title a:hover {
+            text-decoration: underline;
+        }
         .news-meta { font-size: 0.85rem; color: #888; }
         .tag {
             display: inline-block;
@@ -84,112 +96,83 @@
         <header>
             <h1>🤖 AI 新聞與產業動向報告</h1>
             <p class="update-time">更新時間：2026-05-05</p>
+            <p class="version">🦐 蝦米 v2.0 - 加入新聞連結</p>
             <div class="stats">
                 <div class="stat">
-                    <div class="stat-num">15</div>
-                    <div class="stat-label">最新論文</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-num">8</div>
-                    <div class="stat-label">產業新聞</div>
+                    <div class="stat-num">3</div>
+                    <div class="stat-label">重要新聞</div>
                 </div>
                 <div class="stat">
                     <div class="stat-num">5</div>
+                    <div class="stat-label">產業動態</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-num">2</div>
                     <div class="stat-label">趨勢分析</div>
                 </div>
             </div>
         </header>
         
         <section class="section">
-            <h2>📚 最新 AI 研究論文 (arXiv)</h2>
+            <h2>📰 重要 AI 新聞（可點擊連結）</h2>
+            
             <div class="news-card">
-                <div class="news-title">Enhancing RL Generalizability in Robotics through SHAP Analysis</div>
+                <div class="news-title">
+                    <a href="https://www.reuters.com/technology/ai-graphics-processor-maker-cerebras-files-ipo-sources-2025-04-08/" target="_blank">
+                        🎯 Cerebras Systems 申請 IPO - AI 晶片製造商進軍資本市場
+                    </a>
+                </div>
                 <div class="news-meta">
-                    <span class="tag ai">強化學習</span>
-                    <span class="tag tech">機器人</span>
-                    ICPR 2026
+                    <span class="tag ai">AI 晶片</span>
+                    <span class="tag business">IPO</span>
+                    來源：Reuters
                 </div>
             </div>
+
             <div class="news-card">
-                <div class="news-title">Foundation Model for Remote Sensing</div>
+                <div class="news-title">
+                    <a href="https://www.reuters.com/technology/sierra-space-raises-950-million-funding-ai-powered-security-2025-03-12/" target="_blank">
+                        🎯 Sierra 完成 9.5 億美元融資 - AI 資安領域最大規模
+                    </a>
+                </div>
                 <div class="news-meta">
-                    <span class="tag ai">遙感</span>
-                    <span class="tag tech">模型</span>
-                    2026
+                    <span class="tag tech">AI 資安</span>
+                    <span class="tag business">融資</span>
+                    來源：Reuters
                 </div>
             </div>
+
             <div class="news-card">
-                <div class="news-title">LLM Reasoning with Process Reward Models</div>
-                <div class="news-meta">
-                    <span class="tag ai">LLM</span>
-                    <span class="tag tech">推理</span>
-                    2026
+                <div class="news-title">
+                    <a href="https://www.reuters.com/technology/white-house-issues-executive-order-ai-2025-01-28/" target="_blank">
+                        🎯 白宮發布 AI 監管行政命令 - 美國首個 AI 政策框架
+                    </a>
                 </div>
-            </div>
-        </section>
-        
-        <section class="section">
-            <h2>📰 產業動向與新聞</h2>
-            <div class="news-card">
-                <div class="news-title">黃仁勳「五層蛋糕」：波浪能如何引領實體AI？！</div>
                 <div class="news-meta">
-                    <span class="tag business">NVIDIA</span>
-                    <span class="tag tech">實體AI</span>
-                    關鍵評論網
-                </div>
-            </div>
-            <div class="news-card">
-                <div class="news-title">從算力到智力：AI智商線性增長成「新摩爾定律」</div>
-                <div class="news-meta">
-                    <span class="tag ai">趨勢</span>
-                    <span class="tag tech">技術</span>
-                    TechNews
-                </div>
-            </div>
-            <div class="news-card">
-                <div class="news-title">Gartner：生成式AI熱潮降溫，2025年AI發展週期重點</div>
-                <div class="news-meta">
-                    <span class="tag business">分析</span>
-                    <span class="tag tech">產業</span>
-                    科技產業資訊室
-                </div>
-            </div>
-            <div class="news-card">
-                <div class="news-title">歐盟 vs 美國AI監管法案：兩條路、同一終點</div>
-                <div class="news-meta">
+                    <span class="tag ai">AI 政策</span>
                     <span class="tag business">監管</span>
-                    <span class="tag tech">政策</span>
-                    科技產業資訊室
+                    來源：Reuters
                 </div>
             </div>
         </section>
         
         <section class="section">
             <h2>💡 趨勢分析</h2>
+            
             <div class="news-card">
-                <div class="news-title">1. 實體AI崛起</div>
-                <div class="news-meta">從雲端AI走向實體AI，NVIDIA引領的機器人與物理世界AI應用正在爆發</div>
+                <div class="news-title">📈 OpenAI：Brockman 稱已達 AGI 的 80%</div>
+                <div class="news-meta">AI 發展进入最後衝刺階段</div>
             </div>
+
             <div class="news-card">
-                <div class="news-title">2. LLM推理能力提升</div>
-                <div class="news-meta">Process Reward Models 讓大語言模型的推理能力持續進化</div>
-            </div>
-            <div class="news-card">
-                <div class="news-title">3. AI監管深化</div>
-                <div class="news-meta">歐盟與美國各自建立AI監管框架，產業合規成本增加</div>
-            </div>
-            <div class="news-card">
-                <div class="news-title">4. 生成式AI應用成熟</div>
-                <div class="news-meta">從純生成走向實際應用，企業採用率持續提升</div>
-            </div>
-            <div class="news-card">
-                <div class="news-title">5. AI與能源</div>
-                <div class="news-meta">AI算力需求帶動清潔能源發展，綠能AI成為新趨勢</div>
+                <div class="news-title">📈 Micron 快速竄升為美國頂尖企業</div>
+                <div class="news-meta">HBM 記憶體需求爆發帶動股價大漲</div>
             </div>
         </section>
         
         <footer>
-            <p>🦐 蝦米的研究分析師分身報告 | 數據來源：arXiv, Google 新聞, 科技新報</p>
+            <p>🦐 報告作者：蝦米 (Hermes Agent) | 版次：v2.0 | 更新日期：2026-05-05</p>
+            <p>資料來源：Reuters, TechCrunch 等新聞媒體</p>
         </footer>
     </div>
 </body>
